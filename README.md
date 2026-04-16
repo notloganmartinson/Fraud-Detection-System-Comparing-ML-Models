@@ -1,6 +1,6 @@
 # Credit Card Fraud Detection Pipeline
 
-An end-to-end machine learning pipeline for detecting fraudulent credit card transactions using the Kaggle Credit Card Fraud Detection dataset. This project implements a full lifecycle from exploratory data analysis to model interpretability, handling extreme class imbalance (0.17% fraud) through specialized preprocessing and weighted algorithms.
+An end-to-end machine learning pipeline for detecting fraudulent credit card transactions using the Kaggle Credit Card Fraud Detection dataset. This project implements a full lifecycle from exploratory data analysis to model interpretability, handling extreme class imbalance (0.17% fraud) through specialized preprocessing and weighted algorithms. This project was for IT348 and we were allowed to use ai coding. I used Gemini chat interface to plan and Gemini CLI to code this entire project through prompt engineering. 
 
 ## Project Overview
 
